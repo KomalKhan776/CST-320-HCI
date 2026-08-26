@@ -255,22 +255,6 @@ three pressure plates open a door and reveal a collectible.
 
 ---
 
-## Performance targets
-
-From `Performance_Analysis_Template.md`:
-
-| Metric | Target |
-|---|---|
-| Average FPS | ≥ 72 |
-| Minimum FPS | ≥ 72 |
-| Frame time | ≤ 13.9 ms |
-| Draw calls | < 100 |
-| SetPass calls | < 50 |
-| Triangles | < 350,000 |
-| Texture memory | < 512 MB |
-
----
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
