@@ -56,7 +56,7 @@ Inspector, no additional coding is required to build a playable level.
 
 ## Scripts
 
-### CollectibleItem
+### Collectible Item
 
 Attach to any 3D object to turn it into a pickup. It spins and bobs on the spot to draw the
 eye, then plays a sound, spawns a particle effect, and adds to the score when collected.
@@ -107,7 +107,7 @@ restarting level.
 
 ---
 
-### PuzzleElement
+### Puzzle Element
 
 One interactive piece of a puzzle. It moves a visual part, recolours an indicator from red to
 green, plays a sound, and raises `OnActivated` / `OnDeactivated`.
@@ -136,7 +136,7 @@ Emission if you want the glow.
 
 ---
 
-### PuzzleController
+### Puzzle Controller
 
 Watches a group of `PuzzleElement`s and fires `OnPuzzleSolved` when the win condition is met.
 
@@ -158,7 +158,7 @@ fires `OnPuzzleFailed` — useful for driving a "wrong answer" sound or a flash 
 
 ---
 
-### InteractionTrigger
+### Interaction Trigger
 
 An invisible volume that runs a batch of actions the first time the player walks into it.
 
@@ -185,7 +185,7 @@ see the zone drawn in yellow.
 
 ---
 
-### PerformanceMonitor
+### Performance Monitor
 
 Displays live performance metrics and writes labelled snapshots to a CSV file for the
 optimisation report.
@@ -223,9 +223,9 @@ different path invalidates the comparison.
 
 ---
 
-## Wiring a complete puzzle
+## Complete puzzle
 
-A worked example: three pressure plates open a door and reveal a collectible.
+three pressure plates open a door and reveal a collectible.
 
 1. Build three plates, each with a `PuzzleElement` in `Trigger` mode, an indicator Renderer, and
    a `movingPart` assigned to the plate top.
@@ -238,7 +238,6 @@ A worked example: three pressure plates open a door and reveal a collectible.
 4. Give the crystal a `CollectibleItem`, and on its `onCollected` event enable the next
    `InteractionTrigger` in the chain.
 
-Because everything is UnityEvent-driven, chains like this are built entirely in the Inspector.
 
 ---
 
